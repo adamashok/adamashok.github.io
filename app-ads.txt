@@ -1,0 +1,8 @@
+# Nature App - app-ads.txt
+# Replace with your actual publisher IDs from AdMob and AppLovin
+
+# Google AdMob
+google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+
+# AppLovin
+applovin.com, XXXXXXXXXXXXXXXX, DIRECT, 1234567890
